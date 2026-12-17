@@ -5,14 +5,17 @@
 The tools load public data straight from Binance, alternative.me and CoinPaprika in the visitor's browser. A written summary of the market is added to each tool page every day around 06:00 UTC, with the date, so the numbers below can be quoted with that date.
 
 <!--snap-->
-## Crypto market on 16 Dec 2026 (17:02 UTC)
+## Crypto market on 17 Dec 2026 (12:51 UTC)
 
-- Bitcoin is at $43,026 (−4.4% in 24 hours) and Ethereum at $1,316 (−5.0%).
-- The Crypto Fear and Greed Index is 6 (Extreme Fear), compared with 5 yesterday, 5 a week ago, 10 a month ago.
-- Bitcoin dominance is 51.4% and the total crypto market is worth $1.68 trillion (−3.5% in 24 hours).
-- The altcoin season index is 64: 32 of the top 50 altcoins did better than Bitcoin over the last 90 days, so it's not altcoin season yet (that takes 75).
-- Next: Quarterly BTC & ETH options expiry, Fri 25 Dec at 08:00 UTC (in 9 days). After that: US jobs report (NFP) on Fri 8 Jan; US CPI inflation on Wed 13 Jan; FOMC rate decision on Wed 27 Jan.
-- Technical readings for the next 7 days, from the daily close of 15 Dec 2026: Bitcoin No clear direction (higher 7 days later in 52% of 972 similar days, 52% on an ordinary day; likely range −16.0% to +22.1%); Ethereum No clear direction (higher 7 days later in 49% of 1,069 similar days, 51% on an ordinary day; likely range −13.9% to +17.9%). Other coins: Solana no clear direction, XRP no clear direction, BNB no clear direction, Dogecoin no clear direction, Cardano no clear direction, TRON no clear direction, Avalanche leaning down, Chainlink no clear direction, Sui no clear direction, Toncoin not enough history, Polkadot leaning down, Litecoin no clear direction, Bitcoin Cash no clear direction, NEAR leaning down, Aptos no clear direction, Uniswap no clear direction, Aave no clear direction, Pepe no clear direction.
+- Bitcoin is at $45,715 (+3.5% in 24 hours) and Ethereum at $1,443 (+4.9%).
+- The Crypto Fear and Greed Index is 8 (Extreme Fear), compared with 6 yesterday, 5 a week ago, 12 a month ago.
+- Bitcoin dominance is 51.9% and the total crypto market is worth $1.77 trillion (+3.0% in 24 hours).
+- The altcoin season index is 62: 31 of the top 50 altcoins did better than Bitcoin over the last 90 days, so it's not altcoin season yet (that takes 75).
+- BTC funding on Binance is +0.0072% every 8 hours (+7.9% a year), so longs pay shorts. ETH funding is +0.0100%.
+- BTC open interest on Binance is $5.25 billion, +5.5% in 24 hours.
+- 70.5% of Binance accounts holding a BTC futures position are long (long/short ratio 2.39).
+- Next: Quarterly BTC & ETH options expiry, Fri 25 Dec at 08:00 UTC (in 8 days). After that: US jobs report (NFP) on Fri 8 Jan; US CPI inflation on Wed 13 Jan; FOMC rate decision on Wed 27 Jan.
+- Technical readings for the next 7 days, from the daily close of 16 Dec 2026: Bitcoin No clear direction (higher 7 days later in 52% of 973 similar days, 52% on an ordinary day; likely range −15.9% to +22.1%); Ethereum No clear direction (higher 7 days later in 49% of 1,070 similar days, 51% on an ordinary day; likely range −13.9% to +17.9%). Other coins: Solana no clear direction, XRP no clear direction, BNB no clear direction, Dogecoin no clear direction, Cardano no clear direction, TRON no clear direction, Avalanche leaning down, Chainlink no clear direction, Sui no clear direction, Toncoin not enough history, Polkadot leaning down, Litecoin no clear direction, Bitcoin Cash no clear direction, NEAR leaning down, Aptos no clear direction, Uniswap no clear direction, Aave no clear direction, Pepe no clear direction.
 <!--/snap-->
 
 ## Free tools
