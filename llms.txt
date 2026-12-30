@@ -5,14 +5,14 @@
 The tools load public data straight from Binance, alternative.me and CoinPaprika in the visitor's browser. A written summary of the market is added to each tool page every day around 06:00 UTC, with the date, so the numbers below can be quoted with that date.
 
 <!--snap-->
-## Crypto market on 29 Dec 2026 (14:54 UTC)
+## Crypto market on 30 Dec 2026 (14:05 UTC)
 
-- Bitcoin is at $48,458 (0.0% in 24 hours) and Ethereum at $1,555 (+1.1%).
-- The Crypto Fear and Greed Index is 12 (Extreme Fear), compared with 13 yesterday, 12 a week ago, 11 a month ago.
-- Bitcoin dominance is 52.4% and the total crypto market is worth $1.85 trillion (0.0% in 24 hours).
+- Bitcoin is at $48,811 (+1.2% in 24 hours) and Ethereum at $1,580 (+2.2%).
+- The Crypto Fear and Greed Index is 10 (Extreme Fear), compared with 12 yesterday, 10 a week ago, 19 a month ago.
+- Bitcoin dominance is 52.4% and the total crypto market is worth $1.87 trillion (+1.1% in 24 hours).
 - The altcoin season index is 38: 19 of the top 50 altcoins did better than Bitcoin over the last 90 days, so it's not altcoin season yet (that takes 75).
-- Next: US jobs report (NFP), Fri 8 Jan at 13:30 UTC (in 10 days). After that: US CPI inflation on Wed 13 Jan; FOMC rate decision on Wed 27 Jan; US jobs report (NFP) on Fri 5 Feb.
-- Technical readings for the next 7 days, from the daily close of 28 Dec 2026: Bitcoin No clear direction (higher 7 days later in 52% of 985 similar days, 52% on an ordinary day; likely range −10.6% to +13.8%); Ethereum No clear direction (higher 7 days later in 50% of 1,082 similar days, 51% on an ordinary day; likely range −10.6% to +13.0%). Other coins: Solana no clear direction, XRP no clear direction, BNB no clear direction, Dogecoin no clear direction, Cardano sideways, TRON leaning up, Avalanche leaning down, Chainlink no clear direction, Sui sideways, Toncoin not enough history, Polkadot leaning down, Litecoin no clear direction, Bitcoin Cash sideways, NEAR leaning down, Aptos sideways, Uniswap sideways, Aave sideways, Pepe sideways.
+- Next: US jobs report (NFP), Fri 8 Jan at 13:30 UTC (in 9 days). After that: US CPI inflation on Wed 13 Jan; FOMC rate decision on Wed 27 Jan; US jobs report (NFP) on Fri 5 Feb.
+- Technical readings for the next 7 days, from the daily close of 29 Dec 2026: Bitcoin No clear direction (higher 7 days later in 52% of 986 similar days, 52% on an ordinary day; likely range −9.7% to +12.5%); Ethereum No clear direction (higher 7 days later in 49% of 1,083 similar days, 51% on an ordinary day; likely range −10.0% to +12.3%). Other coins: Solana no clear direction, XRP no clear direction, BNB no clear direction, Dogecoin no clear direction, Cardano sideways, TRON leaning up, Avalanche leaning down, Chainlink no clear direction, Sui sideways, Toncoin not enough history, Polkadot leaning down, Litecoin no clear direction, Bitcoin Cash sideways, NEAR leaning down, Aptos sideways, Uniswap sideways, Aave sideways, Pepe sideways.
 <!--/snap-->
 
 ## Free tools
